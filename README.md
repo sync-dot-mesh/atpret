@@ -1,7 +1,6 @@
 # atpret
 
 [![CI](https://github.com/sync-dot-mesh/atpret/actions/workflows/ci.yml/badge.svg)](https://github.com/sync-dot-mesh/atpret/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-AGPLv3-blue.svg)](./LICENSE)
 
 Automated, cross-platform DPI-bypass orchestrator. The name reads as
 "automated" + "zapret" (Russian for "block/prohibit"), with a
@@ -38,10 +37,7 @@ real, known-blocked targets before Windows is touched at all. Windows
 next (`WinDivert` invocation, same strategy logic). macOS explicitly
 best-effort/partial, matching upstream's own stated support level.
 
-**Licensing**: AGPLv3, consistent with the rest of `sync-dot-mesh`.
-Deliberately different from `argenv`'s permissive `MIT OR Apache-2.0`
-— `argenv` is a general-purpose library meant for external adoption
-independent of `atpret` entirely.
+**Licence**: [0BSD](LICENSE).
 
 **Org placement**: lives under `sync-dot-mesh` for now, alongside
 `core` and `argenv`'s sibling projects, for convenience during early
